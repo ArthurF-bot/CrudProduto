@@ -25,7 +25,7 @@ public class ProdutoDAO {
     // R — Read: devolve todos os produtos, em ordem de código}
     public List<Produto> listar() throws SQLException {
         List<Produto> lista = new ArrayList<>();
-        String sql = "SELECT id, codigo, descricao, preco, estoque" + "FROM produto ORDER BY codigo";
+        String sql = "SELECT id, codigo, descricao, preco, estoque FROM produto ORDER BY codigo";
         try (Connection con = Conexao.getConexao();
             PreparedStatement ps = con.prepareStatement(sql);
             ResultSet rs = ps.executeQuery()) {

@@ -56,7 +56,7 @@ public class MenuProdutos {
     static void listar() throws SQLException {
         List<Produto> produtos = dao.listar();
         System.out.printf("%-4s %-9s %-28s %10s %8s%n",
-                    "ID", "Código", "Descrição", "Preço", "Estoque");
+                    "id", "Código", "Descrição", "Preço", "Estoque");
         for (Produto p : produtos) {
             System.out.printf("%-4d %-9s %-28s %10.2f %8d%n",
                 p.getId(), p.getCodigo(), p.getDescricao(),
