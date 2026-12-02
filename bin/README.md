@@ -1,4 +1,4 @@
-# CRUD de Produtos - EMpresa A
+# CRUD de Produtos - Empresa A
 Cadastro de produtos com **Java**,**Swing** e **MySQL**, desenvolvido no curso técnico em Desenvolvimento de Sistemas do SENAI.
 
 O sistema cadastra, lista, altera e exclui produtos (Código, descrição, preço e estoque), pelo terminal ('MenuProdutos') ou por uma janela ('TelaProdutos').
