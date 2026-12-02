@@ -16,4 +16,4 @@ O sistema cadastra, lista, altera e exclui produtos (Código, descrição, preç
 
 ## Autor 
 
-Arthur do Prado Furtado - [github.com/ArthurF-bot]
+Arthur do Prado Furtado - [github.com/ArthurF-bot] (https://github.com/ArthurF-bot/CrudProduto)
