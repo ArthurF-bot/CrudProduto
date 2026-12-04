@@ -11,7 +11,7 @@ public class MenuProdutos {
         int opcao;
         do {
             System.out.println();
-            System.out.println("=== PRODUTOS — EMPRESA A ===");
+            System.out.println("=== PRODUTOS = EMPRESA A ===");
              System.out.println("1-Cadastrar 2-Listar 3-Alterar 4-Excluir 0-Sair");
              opcao = lerInteiro("Opção: ");
  
@@ -38,6 +38,7 @@ public class MenuProdutos {
                }   
             } catch (SQLException e) {
             System.out.println("Erro no banco de dados: " + e.getMessage());
+            
             }
         } while (opcao != 0);
     }
